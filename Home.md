@@ -11,7 +11,7 @@ __The script has to run in the same folder as your generated nbt file is!__
 
 ![image](https://github.com/qraftyfied/setupper-structure-datapack/assets/125701888/117e283d-ae73-48fc-a4ab-7a053c667b2b)
 Type in the name of the file of your generated structure (without the .nbt file ending) 
-*Dont know how to get the .nbt? Watch my german YouTube video! 😊 [qrafty on YouTube](https://www.youtube.com/watch?v=0ewJHbFkFu8&t=157s&ab_channel=qrafty) *
+*Dont know how to get the .nbt? Watch my german YouTube video!* 😊 [qrafty on YouTube](https://www.youtube.com/watch?v=0ewJHbFkFu8&t=157s&ab_channel=qrafty) 
 
 ![image](https://github.com/qraftyfied/setupper-structure-datapack/assets/125701888/ff262d33-8333-47d7-8965-3d25ad597dca)
 Feel free to put anything in, as long as it is without a space. If you want to combine multiple generated dtapacks afterwards, it could be useful to have the same namespace in every pack then.
@@ -35,6 +35,7 @@ Oooo, spacing! Specifies basically how rare the structure is. If the number is g
 Ahh, basically the same as spacing, but *different*. Just take your spacing number and divide 5 from it. Never let it be greater that the spacing number, otherwise the pack will break! 💀
 
 ![image](https://github.com/qraftyfied/setupper-structure-datapack/assets/125701888/41a10c13-5f5c-473c-8e30-f4caf489696a)
+
 *You did it! Im proud of you* 🥰
 
 __I sincerly apologize for the broken english and the cringiness of this text, im bored and a german potato. 🥔__
